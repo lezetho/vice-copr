@@ -63,6 +63,14 @@ install -Dpm 0644 packaging/vice.service %{buildroot}%{_prefix}/lib/systemd/user
 %check
 desktop-file-validate %{buildroot}%{_datadir}/applications/vice.desktop
 
+%post
+cat <<'EOF'
+========
+To start Vice (and enable it by default), run:
+
+systemctl --user enable --now vice.service
+EOF
+
 %files -f %{pyproject_files}
 %license LICENSE
 %license vice/fonts/LICENSE.txt
