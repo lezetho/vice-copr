@@ -17,6 +17,6 @@ It also builds two Python dependencies that Fedora does not ship:
 ## Install
 
 ```bash
-sudo dnf copr enable lezetho/vice-copr
+sudo dnf copr enable lezetho/vice-clipper
 sudo dnf install vice-clipper
 ```
