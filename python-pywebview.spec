@@ -4,7 +4,7 @@
 
 %global pypi_name pywebview
 
-Name:           python-pywebview
+Name:           python3-pywebview
 Version:        6.2.1
 Release:        1%{?dist}
 Summary:        Lightweight cross-platform webview library for Python

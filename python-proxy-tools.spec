@@ -4,7 +4,7 @@
 
 %global pypi_name proxy_tools
 
-Name:           python-proxy-tools
+Name:           python3-proxy-tools
 Version:        0.1.0
 Release:        1%{?dist}
 Summary:        Proxy object implementation extracted from Werkzeug
