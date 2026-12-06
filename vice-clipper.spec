@@ -3,7 +3,7 @@
 %endif
 
 Name:           vice-clipper
-Version:        2.19.0
+Version:        2.19.1
 Release:        1%{?dist}
 Summary:        Instant replay game clip recorder for Linux
 License:        GPL-3.0-or-later
@@ -83,5 +83,8 @@ EOF
 %{_prefix}/lib/systemd/user/vice.service
 
 %changelog
+* Sat Dec 05 2026 Lezetho <hello@lezetho.xyz> - 2.19.1-1
+- Update to 2.19.1
+
 * Wed Dec 02 2026 Lezetho <hello@lezetho.xyz> - 2.19.0-1
 - Initial Fedora 43/44/45 package
