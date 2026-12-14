@@ -3,7 +3,7 @@
 %endif
 
 Name:           vice-clipper
-Version:        2.20.0
+Version:        2.21.1
 Release:        1%{?dist}
 Summary:        Instant replay game clip recorder for Linux
 License:        GPL-3.0-or-later
@@ -83,6 +83,9 @@ EOF
 %{_prefix}/lib/systemd/user/vice.service
 
 %changelog
+* Mon Dec 14 2026 Lezetho <hello@lezetho.xyz> - 2.21.1-1
+- Update to 2.21.1
+
 * Sun Dec 13 2026 Lezetho <hello@lezetho.xyz> - 2.20.0-1
 - Update to 2.20.0
 
